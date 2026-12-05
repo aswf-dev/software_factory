@@ -203,8 +203,8 @@ importers:
         specifier: 0.2.2-rc.5
         version: 0.2.2-rc.5(aa21251c09bdd5b3d4fe40309cc34726)
       '@informalsystems/quint':
-        specifier: 0.33.1
-        version: 0.33.1
+        specifier: 0.35.0
+        version: 0.35.0
       '@types/node':
         specifier: 26.6.6
         version: 26.6.6
@@ -3325,8 +3325,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@informalsystems/quint@0.33.1':
-    resolution: {integrity: sha512-EYsgxr9SEsumYiix6pD8jbXPiPJoNbQaUxnrLE+dSVL+B9eQHPkVjSW7CBFEoBeMhau/1n70DAQOKvgxa1pVfw==}
+  '@informalsystems/quint@0.35.0':
+    resolution: {integrity: sha512-IMCoGVKZCmbTLvvaZnAdpYj8xIIde+8TEOhpVV/lsljWPl9+OdsRoZv8PpvV7KYXyvDlUGfVEf9TPQ8GDzjmeA==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -4995,8 +4995,8 @@ packages:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
     engines: {node: '>=8'}
 
-  tar@8.1.2:
-    resolution: {integrity: sha512-yzdgDKPqRFlEYBtTJVP91hT2zyTwadRzAALlGccmGhNYucV2iJyShQLTdSAh/YY9efLmjNjkktsvAwhVg6Sifw==}
+  tar@8.0.5:
+    resolution: {integrity: sha512-iYroSHv/iVs5Bfy7uXCZVTye64oecqEETP3jvxksDcJlf8E3hreHYyhT+Qu7b+JgniditLaQbk4ZujNAnPEX9w==}
     engines: {node: '>=22'}
 
   tiny-inflate@1.0.3:
@@ -9408,7 +9408,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@informalsystems/quint@0.33.1':
+  '@informalsystems/quint@0.35.0':
     dependencies:
       '@grpc/grpc-js': 1.14.5
       '@grpc/proto-loader': 0.7.15
@@ -9431,7 +9431,7 @@ snapshots:
       lodash.clonedeep: 4.5.0
       protobufjs: 7.6.6
       seedrandom: 3.0.5
-      tar: 8.1.2
+      tar: 8.0.5
       yargs: 17.7.3
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
@@ -10893,7 +10893,7 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  tar@8.1.2: {}
+  tar@8.0.5: {}
 
   tiny-inflate@1.0.3: {}
 
