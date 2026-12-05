@@ -1,0 +1,16 @@
+pnpm-lock.yaml
+  h_1b119f25eaf333 181-183,204,4136-4137,4735,4998-5000,5180-5181,5656,5819,5854,6726,6755,7188,7201,9012,9024,9241,9250,9280,9425,9434,9508,10084,10640,10645,10704,10896,11030
+pnpm-workspace.yaml
+  h_1b119f25eaf333 39-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "83450c08a2a05bb790ac1e4aa48393287a935d00",
+  "prompts": {},
+  "humans": {
+    "h_1b119f25eaf333": {
+      "author": "philipz <philipzheng@gmail.com>"
+    }
+  }
+}
