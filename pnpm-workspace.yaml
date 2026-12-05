@@ -36,6 +36,13 @@ overrides:
   # fflate moderate GHSA-px8p-9vwx-vf98。vitest 上游升版後可移除。
   vite: '>=8.2.4 <9'
   fflate: '>=0.8.3 <1'
+  # pnpm audit（2026-12-05）：
+  # - cross-spawn critical/high（<7.1.1，dsh>@modelcontextprotocol/client 及 quint）
+  # - ws high GHSA-37g9-w4hg-h9qr（<8.23.0，dsh）
+  # - tar high（<8.0.2，@informalsystems/quint）
+  cross-spawn: '>=7.1.2 <8'
+  ws: '>=8.23.1 <9'
+  tar: '>=8.0.2 <9'
 auditConfig:
   ignoreGhsas:
     # http-cache-semantics max-stale（high，2026-10-03 起擋 CI）：上游尚無修補版，
